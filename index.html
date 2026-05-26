@@ -1,0 +1,173 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Data Analytics Portfolio</title>
+    <style>
+        :root {
+            --bg-color: #0f172a;
+            --card-bg: #1e293b;
+            --text-color: #f8fafc;
+            --text-muted: #94a3b8;
+            --accent-color: #38bdf8;
+        }
+
+        body {
+            font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+            background-color: var(--bg-color);
+            color: var(--text-color);
+            margin: 0;
+            padding: 0;
+            line-height: 1.6;
+        }
+
+        header {
+            text-align: center;
+            padding: 5rem 2rem;
+            background: linear-gradient(180deg, #1e1b4b 0%, var(--bg-color) 100%);
+        }
+
+        header h1 {
+            font-size: 3rem;
+            margin: 0;
+            color: #fff;
+        }
+
+        header p {
+            color: var(--accent-color);
+            font-size: 1.2rem;
+            margin-top: 0.5rem;
+        }
+
+        .container {
+            max-width: 1100px;
+            margin: 0 auto;
+            padding: 2rem;
+        }
+
+        .project-card {
+            background-color: var(--card-bg);
+            border-radius: 12px;
+            padding: 2rem;
+            margin-bottom: 3rem;
+            box-shadow: 0 10px 15px -3px rgba(0, 0, 0, 0.3);
+        }
+
+        .project-title {
+            font-size: 1.8rem;
+            margin-top: 0;
+            color: #fff;
+        }
+
+        .project-tags {
+            margin: 0.5rem 0 1.5rem 0;
+        }
+
+        .tag {
+            background-color: #334155;
+            color: var(--accent-color);
+            padding: 0.3rem 0.8rem;
+            border-radius: 20px;
+            font-size: 0.85rem;
+            margin-right: 0.5rem;
+            display: inline-block;
+        }
+
+        .project-description {
+            color: var(--text-muted);
+            margin-bottom: 1.5rem;
+        }
+
+        /* Container to keep Power BI / Excel looking perfect and responsive */
+        .dashboard-container {
+            position: relative;
+            width: 100%;
+            padding-top: 56.25%; /* 16:9 Aspect Ratio */
+            border-radius: 8px;
+            overflow: hidden;
+            background-color: #000;
+        }
+
+        .dashboard-container iframe {
+            position: absolute;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+            border: 0;
+        }
+
+        footer {
+            text-align: center;
+            padding: 3rem;
+            color: var(--text-muted);
+            border-top: 1px solid #1e293b;
+        }
+    </style>
+</head>
+<body>
+
+    <header>
+        <!-- 1. REPLACE YOUR NAME AND ROLE HERE -->
+        <h1>Yash More</h1>
+        <p>Data Analyst & Software Developer</p>
+    </header>
+
+    <div class="container">
+
+        <!-- PROJECT 1: POWER BI DASHBOARD -->
+        <div class="project-card">
+            <!-- 2. REPLACE PROJECT TITLE -->
+            <div class="project-title">Interactive Business Performance Dashboard</div>
+            
+            <div class="project-tags">
+                <span class="tag">Power BI</span>
+                <span class="tag">DAX</span>
+                <span class="tag">Data Modeling</span>
+            </div>
+            
+            <!-- 3. REPLACE DESCRIPTION -->
+            <p class="project-description">
+                An interactive dashboard designed to track key business metrics, sales trends, and regional performance. 
+                Use the slicers on the left panel inside the report to filter the data by year, category, and region dynamically.
+            </p>
+
+            <div class="dashboard-container">
+                <!-- 4. REPLACE THE URL INSIDE THE src="" BELOW WITH YOUR POWER BI PUBLIC LINK -->
+                <iframe title="PowerBI Dashboard" src="https://app.powerbi.com/view?r=eyJrIjoiYTBlN2FiMzEt..." allowFullScreen="true"></iframe>
+            </div>
+        </div>
+
+
+        <!-- PROJECT 2: EXCEL MODEL -->
+        <div class="project-card">
+            <!-- 5. REPLACE SECOND PROJECT TITLE -->
+            <div class="project-title">Advanced Excel Financial Modeling & Pivot Analysis</div>
+            
+            <div class="project-tags">
+                <span class="tag">Excel</span>
+                <span class="tag">Pivot Tables</span>
+                <span class="tag">VLOOKUP / XLOOKUP</span>
+            </div>
+            
+            <!-- 6. REPLACE SECOND DESCRIPTION -->
+            <p class="project-description">
+                A fully interactive Excel spreadsheet embedded directly from OneDrive. 
+                You can browse through the sheets, filter the interactive Pivot Tables, and look at the trend analysis charts below.
+            </p>
+
+            <div class="dashboard-container">
+                <!-- 7. REPLACE THE URL INSIDE THE src="" BELOW WITH YOUR EXCEL EMBED LINK -->
+                <iframe src="https://onedrive.live.com/embed?resid=..." width="100%" height="100%" frameborder="0" scrolling="no"></iframe>
+            </div>
+        </div>
+
+    </div>
+
+    <footer>
+        <p>© 2026 Yash More. Built for interaction.</p>
+    </footer>
+
+</body>
+</html>
